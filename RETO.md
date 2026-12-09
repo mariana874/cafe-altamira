@@ -45,4 +45,11 @@ lista de verificación y demuestras que se cumple.
 
 ## Mi lista de verificación
 
-<!-- Escribe aquí tus 5 o más verificaciones -->
+- [x] Dado que abro Eventos, cuando reviso el HTML, entonces veo un enlace para saltar directamente al contenido principal.
+- [x] Dado que reviso las catas, cuando leo cada artículo, entonces encuentro su título, fecha, cupos y precio.
+- [x] Dado que reviso los datos de contacto del formulario, cuando comparo las etiquetas con los campos, entonces cada etiqueta coincide con el id de un campo obligatorio.
+- [x] Dado que reviso la selección de una cata, cuando inspecciono sus opciones, entonces están agrupadas en un fieldset con un legend.
+- [x] Dado que reviso las imágenes, cuando leo sus atributos alt, entonces la finca tiene una descripción y el grano decorativo tiene alt vacío.
+- [x] Dado que reviso la navegación, cuando comparo ambas páginas, entonces cada menú enlaza a la otra página y señala la página actual.
+- [ ] Dado que uso el formulario con el teclado, cuando recorro los controles, entonces puedo completar la inscripción con el foco visible.
+- [ ] Dado que analizo Eventos con Lighthouse, cuando consulto Accesibilidad, entonces obtengo 90 o más y guardo la captura solicitada.
