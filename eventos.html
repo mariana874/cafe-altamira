@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catas y eventos · Café Altamira</title>
+  <meta name="description" content="Conoce las catas de Café Altamira e inscríbete para descubrir los sabores del Eje Cafetero." />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="encabezado">
+    <a class="logo" href="index.html">
+      <img src="img/grano.svg" width="28" height="28" alt="" />
+      Café Altamira
+    </a>
+    <nav aria-label="Principal">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#cafes">Cafés</a></li>
+        <li><a href="index.html#historia">Historia</a></li>
+        <li><a href="index.html#suscripcion">Suscripción</a></li>
+        <li><a href="eventos.html" aria-current="page">Catas y eventos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <div class="hero">
+      <h1>Catas de Café Altamira</h1>
+      <p>Descubre los aromas, sabores y tradiciones de los cafés especiales de Risaralda.</p>
+      <a class="boton" href="#inscripcion">Inscribirme a una cata</a>
+    </div>
+
+    <section class="seccion" aria-labelledby="catas-titulo" id="catas">
+      <h2 id="catas-titulo">Próximas catas</h2>
+      <p>Encuentra la experiencia que más te guste. Los horarios y cupos son ilustrativos para esta actividad académica.</p>
+      <figure class="figura">
+        <img src="img/finca.svg" alt="Casa de una finca cafetera con techo rojo entre montañas verdes" width="600" height="300" />
+        <figcaption>El café comienza en nuestras montañas de Risaralda.</figcaption>
+      </figure>
+      <div class="catas-grid">
+        <article class="cata">
+          <h3>Cata de café clásico</h3>
+          <p>Aprende a reconocer notas de chocolate y panela del café Altamira Clásico.</p>
+          <p><strong>Fecha:</strong> <time datetime="2026-12-16T16:00">16 de diciembre de 2026, 4:00 p. m.</time></p>
+          <p><strong>Cupos:</strong> 12 personas.</p>
+          <p class="precio">Precio: $25.000 COP</p>
+        </article>
+        <article class="cata">
+          <h3>Aromas de Geisha</h3>
+          <p>Descubre sus notas florales de jazmín y el sabor del durazno.</p>
+          <p><strong>Fecha:</strong> <time datetime="2026-12-20T15:00">20 de diciembre de 2026, 3:00 p. m.</time></p>
+          <p><strong>Cupos:</strong> 10 personas.</p>
+          <p class="precio">Precio: $35.000 COP</p>
+        </article>
+        <article class="cata">
+          <h3>Experiencia Honey</h3>
+          <p>Explora los sabores dulces de miel y frutos rojos del Honey La Esmeralda.</p>
+          <p><strong>Fecha:</strong> <time datetime="2027-01-09T10:00">9 de enero de 2027, 10:00 a. m.</time></p>
+          <p><strong>Cupos:</strong> 15 personas.</p>
+          <p class="precio">Precio: $30.000 COP</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" id="inscripcion" aria-labelledby="inscripcion-titulo">
+      <h2 id="inscripcion-titulo">Inscríbete a una cata</h2>
+      <p>Completa tus datos y escoge la experiencia que quieres disfrutar.</p>
+      <form class="formulario-eventos" action="#" method="get">
+        <div>
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+        </div>
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <fieldset>
+          <legend>Elige la cata a la que deseas asistir</legend>
+          <div class="opcion">
+            <input id="cata-clasica" type="radio" name="cata" value="clasica" required />
+            <label for="cata-clasica">Cata de café clásico</label>
+          </div>
+          <div class="opcion">
+            <input id="cata-geisha" type="radio" name="cata" value="geisha" />
+            <label for="cata-geisha">Aromas de Geisha</label>
+          </div>
+          <div class="opcion">
+            <input id="cata-honey" type="radio" name="cata" value="honey" />
+            <label for="cata-honey">Experiencia Honey</label>
+          </div>
+        </fieldset>
+        <div class="opcion">
+          <input id="datos" name="datos" type="checkbox" required />
+          <label for="datos">Acepto el tratamiento de datos personales para esta inscripción</label>
+        </div>
+        <button type="submit" class="boton">Enviar inscripción</button>
+      </form>
+    </section>
+  </main>
+  <footer class="pie">
+    <div>
+      <h2>Visítanos</h2>
+      <address>
+        Carrera 7 # 12-45, Santuario, Risaralda<br />
+        Tel. <a href="tel:+576063680000">606 368 0000</a>
+      </address>
+    </div>
+    <div>
+      <table>
+        <caption>Horario de atención</caption>
+        <thead><tr><th scope="col">Días</th><th scope="col">Horario</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Lunes a viernes</th><td>8:00 a. m. – 6:00 p. m.</td></tr>
+          <tr><th scope="row">Sábados</th><td>9:00 a. m. – 2:00 p. m.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </footer>
+</body>
+</html>
