@@ -109,7 +109,7 @@ body {
 /* ----- Catálogo ----- */
 .productos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 1.5rem;
 }
 .producto {
@@ -142,7 +142,7 @@ body {
 .formulario label { display: block; font-weight: 600; margin-bottom: .25rem; }
 .formulario input {
   padding: .7rem 1rem;
-  min-width: 260px;
+  width: 100%;
   border: 2px solid #8a7a6d;
   border-radius: .5rem;
   font: inherit;
@@ -166,3 +166,24 @@ body {
 .pie caption { text-align: left; font-weight: 700; margin-bottom: .5rem; }
 .pie th,
 .pie td { text-align: left; padding: .25rem 1rem .25rem 0; }
+
+/* Catas e inscripción */
+.catas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
+}
+.cata { padding: 1rem; border: 1px solid #e6dccf; border-radius: .75rem; }
+.formulario-eventos { display: grid; gap: 1rem; max-width: 36rem; }
+.formulario-eventos > div > label { font-weight: 600; }
+.formulario-eventos input[type="text"],
+.formulario-eventos input[type="email"] {
+  display: block;
+  width: 100%;
+  padding: .7rem;
+  border: 2px solid #8a7a6d;
+  border-radius: .5rem;
+  font: inherit;
+}
+.formulario-eventos fieldset { min-width: 0; border: 1px solid #8a7a6d; }
+.formulario-eventos .boton { justify-self: start; background: var(--cafe); color: #fff; }
